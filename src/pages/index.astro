@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import Sprite from '../components/Sprite.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Concept from '../components/Concept.astro';
+import Team from '../components/Team.astro';
+import Tornei from '../components/Tornei.astro';
+import Festival from '../components/Festival.astro';
+import Iscrizioni from '../components/Iscrizioni.astro';
+// Versione precedente, con la fotocamera: '../components/Instagram.astro'
+import Instagram from '../components/InstagramChat.astro';
+import Footer from '../components/Footer.astro';
+import Ball from '../components/Ball.astro';
+---
+<Base>
+  <Sprite />
+  <Header />
+  <main id="main">
+    <Hero />
+    <Concept />
+    <Team />
+    <Festival />
+    <Tornei />
+    <Iscrizioni />
+    <Instagram />
+  </main>
+  <Footer />
+  <Ball />
+  <script>
+    import '../scripts/main.js';
+  </script>
+</Base>

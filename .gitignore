@@ -1,0 +1,43 @@
+# Dipendenze
+node_modules/
+
+# File generati da Astro
+dist/
+.astro/
+
+# Grafo generato da graphify (si rigenera con `graphify update .`)
+graphify-out/
+
+# Variabili d'ambiente e chiavi
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Log
+*.log
+
+# Python (brand/build.py)
+__pycache__/
+*.pyc
+
+# Impostazioni personali di Claude Code
+.claude/settings.local.json
+.claude/worktrees/
+
+# Editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Servizi di pubblicazione
+.vercel/
+.netlify/
+.wrangler/

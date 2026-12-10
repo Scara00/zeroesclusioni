@@ -1,0 +1,29 @@
+---
+// Caratteri serviti dal sito stesso: nessuna richiesta a Google Fonts.
+import '@fontsource/bowlby-one';
+import '@fontsource-variable/rubik';
+import '@fontsource-variable/albert-sans';
+import '../styles/global.css';
+import { site } from '../data/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title = site.title, description = site.description } = Astro.props;
+---
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="theme-color" content="#FFFFFF">
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<slot />
+</body>
+</html>

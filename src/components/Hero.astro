@@ -1,0 +1,28 @@
+---
+import { festival } from '../data/site';
+
+const dettagli = [festival.quando, festival.luogo, festival.nota].filter(Boolean).join(' · ');
+---
+<section class="hero" id="top" aria-labelledby="title">
+  <svg class="hero-bg" aria-hidden="true"><use href="#zm"/></svg>
+  <div class="hero-in">
+    <h1 class="title" id="title" aria-label="Zero Esclusioni">
+      <span class="t1" aria-hidden="true">ZER<span class="o-slot" data-anchor="hero"><svg class="sball"><use href="#ball"/></svg></span></span>
+      <span class="t2" aria-hidden="true">ESCLUSIONI</span>
+    </h1>
+    <div class="hero-side">
+      <p><b>Beach volley e green volley a Milano est.</b> Tornei ed eventi aperti a tutti: qualunque sia il tuo livello, in campo c’è posto per te.</p>
+      <div class="hero-cta">
+        <a class="btn btn-y" href="#concept">Chi siamo</a>
+      </div>
+    </div>
+    <div class="hero-fest">
+      <p class="hf-name"><span>Vibe</span> Fest</p>
+      <div class="hf-text">
+        <p>Un weekend di green volley, cibo del territorio e musica. Anche se non giochi.</p>
+        <p class="hf-info">{dettagli}</p>
+      </div>
+      <a class="btn btn-p" href="#festival">Scopri il Vibe Fest <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</section>

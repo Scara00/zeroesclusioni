@@ -1,0 +1,37 @@
+---
+import { stati, tornei } from '../data/tornei';
+---
+<section class="sec tornei" id="tornei" aria-labelledby="tornei-h">
+  <div class="t-head">
+    <h2 class="h2" id="tornei-h" data-reveal>I nostri tornei</h2>
+    <div data-reveal style="--rd:80ms">
+      <p class="lead">Si parte con la Green Volley Cup, nel verde di Cernusco sul Naviglio. I prossimi tornei li pubblicheremo su Dink.</p>
+      <a class="link" href="#iscrizioni">Come iscriversi <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+
+  <div class="grid">
+    {tornei.map((torneo) => (
+      <article class:list={['tcard', { 'tc-done': torneo.stato === 'concluso' }]}>
+        <div class="tc-top">
+          <p class:list={['tc-date', { 'tc-year': torneo.soloAnno }]}><span class="d">{torneo.data}</span><span class="m">{torneo.periodo}</span></p>
+          <span class:list={['tc-st', stati[torneo.stato].classe]}>{stati[torneo.stato].testo}</span>
+        </div>
+        <h3>{torneo.nome}</h3>
+        <ul class="tc-meta">
+          <li><svg aria-hidden="true"><use href="#pin-i"/></svg>{torneo.luogo}</li>
+          <li><svg aria-hidden="true"><use href="#court-i"/></svg>{torneo.tipo}</li>
+          <li><svg aria-hidden="true"><use href="#team-i"/></svg>{torneo.formula}</li>
+        </ul>
+        <a class="btn btn-y" href={torneo.link.href}>{torneo.link.testo} <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </article>
+    ))}
+
+    <article class="tcard tc-end">
+      <span class="tc-slot" data-anchor="tornei"><svg class="sball"><use href="#ball"/></svg></span>
+      <h3>I prossimi tornei saranno su Dink</h3>
+      <p>Date, sedi e formule le annunciamo lì e su Instagram. Le iscrizioni sono in arrivo.</p>
+      <a class="btn btn-y" href="#iscrizioni">Come iscriversi <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </article>
+  </div>
+</section>

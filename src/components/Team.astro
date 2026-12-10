@@ -1,0 +1,22 @@
+---
+import { Image } from 'astro:assets';
+import { team } from '../data/team';
+---
+<section class="sec team rule" id="team" aria-labelledby="team-h">
+  <div class="split">
+    <div class="intro">
+      <h2 class="h2" id="team-h" data-reveal>La squadra.</h2>
+      <p class="lead" data-reveal style="--rd:80ms">Le persone che organizzano tornei ed eventi di Zero Esclusioni. Prima di tutto, giocatori come te.</p>
+    </div>
+    <ul class="mates">
+      {team.map(({ nome, foto, aka, descrizione }, i) => (
+        <li class="mate" data-reveal style={i % 3 ? `--rd:${(i % 3) * 90}ms` : undefined}><span class="pic" aria-hidden="true">{foto ? <Image src={foto} alt="" width={540} /> : nome[0]}</span><div class="who"><h3>{nome}</h3>{aka && <p class="aka">AKA <em>«{aka}»</em></p>}{descrizione && <p class="bio"><em>«{descrizione}»</em></p>}</div></li>
+      ))}
+      <li class="mate open" data-reveal style="--rd:180ms">
+        <a class="pic" href="#tornei" aria-label="Il prossimo posto è tuo: vedi i tornei"><span class="seat" data-anchor="team"><svg class="sball"><use href="#ball"/></svg></span></a>
+        <h3>Il prossimo sei tu</h3>
+        <p><a href="#tornei">Scegli un torneo</a></p>
+      </li>
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,35 @@
+---
+const tasti = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'];
+---
+<section class="sec iscr rule" id="iscrizioni" aria-labelledby="iscr-h">
+  <div class="split split--rev">
+    <div>
+      <h2 class="h2" id="iscr-h" data-reveal>Le iscrizioni passano da Dink.</h2>
+      <p class="lead" data-reveal style="--rd:80ms">Apriranno a breve: intanto scarica l’app. Potrai iscriverti da solo, in coppia o con la tua squadra. Se cerchi compagni, scrivici e ti aiutiamo noi.</p>
+      <ol class="steps">
+        <li data-reveal><span class="n" aria-hidden="true">1</span><div><h3>Scarica l’app Dink</h3><p>Da App Store o Google Play, è gratuita.</p></div></li>
+        <li data-reveal style="--rd:100ms"><span class="n" aria-hidden="true">2</span><div><h3>Cerca «Zero Esclusioni»</h3><p>Lì trovi i nostri tornei appena aprono le iscrizioni.</p></div></li>
+        <li data-reveal style="--rd:200ms"><span class="n" aria-hidden="true">3</span><div><h3>Scegli il torneo</h3><p>Quando aprono le iscrizioni, ti iscrivi direttamente dall’app.</p></div></li>
+      </ol>
+      <div class="get">
+        <a class="btn btn-p btn-dink" href="#instagram"><span class="cta-slot" data-anchor="dink"><svg class="sball"><use href="#ball"/></svg></span>Avvisami quando aprono</a>
+      </div>
+    </div>
+    <div class="phone-wrap" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <p class="s-title">Cerca</p>
+          <div class="search"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="typed" data-text="Zero Esclusioni">Zero Esclusioni</span><i class="caret"></i></div>
+          <div class="result show ready"><svg class="rb"><use href="#zm"/></svg><div><b>Zero Esclusioni</b><small>Tornei di beach e green volley</small></div><span class="go">Presto</span></div>
+          <div class="ghost-row"></div>
+          <div class="ghost-row"></div>
+          <div class="kbd">
+            {tasti.map(riga => <div class="k-row">{[...riga].map(l => <span class="key" data-key={l}>{l}</span>)}</div>)}
+            <div class="k-row"><span class="key k-space" data-key=" ">spazio</span><span class="key k-enter" data-key="enter">Cerca</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="phone-note">Schermata illustrativa</p>
+    </div>
+  </div>
+</section>

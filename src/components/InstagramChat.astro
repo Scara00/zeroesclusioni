@@ -1,0 +1,29 @@
+---
+import { links, festival } from '../data/site';
+const profilo = links.instagramProfilo ? `@${links.instagramProfilo}` : 'Zero Esclusioni ASD';
+const quando = `${festival.quando}, ${festival.luogo}.${festival.nota ? ' La data precisa la annunciamo su Instagram.' : ''}`;
+---
+<section class="sec chat" id="instagram" aria-labelledby="insta-h">
+  <div class="split">
+    <div class="chat-intro">
+      <h2 class="h2" id="insta-h" data-reveal>Hai una domanda? Scrivici.</h2>
+      <p class="lead" data-reveal style="--rd:80ms">Su Instagram ti rispondiamo noi. E date, sedi e novità dei tornei le pubblichiamo lì per prime.</p>
+      <a class="ig-card" href={links.instagram} data-reveal style="--rd:160ms" aria-label={`Seguici su Instagram: ${profilo} (apre Instagram)`}>
+        <span class="ig-k">Seguici su Instagram</span>
+        <span class="ig-name">{profilo}</span>
+        <span class="ig-go">Apri il profilo <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </a>
+    </div>
+    <div class="talk">
+      <dl>
+        <dt data-reveal>Sono da solo, posso giocare?</dt>
+        <dd data-reveal style="--rd:120ms">Certo. Ti aiutiamo noi a trovare compagni.</dd>
+        <dt data-reveal>E se non ho mai giocato?</dt>
+        <dd data-reveal style="--rd:120ms">Vieni lo stesso: in campo c’è posto per tutti.</dd>
+        <dt data-reveal>Quando è il Vibe Fest?</dt>
+        <dd data-reveal style="--rd:120ms">{quando}</dd>
+      </dl>
+      <a class="reply" href={links.instagram}><span class="cta-slot" data-anchor="insta"><svg class="sball" aria-hidden="true"><use href="#ball"/></svg></span>Scrivici su Instagram</a>
+    </div>
+  </div>
+</section>

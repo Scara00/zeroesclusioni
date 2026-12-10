@@ -1,0 +1,50 @@
+---
+import { links } from '../data/site';
+---
+<footer class="foot" aria-labelledby="foot-h">
+  <div class="foot-in">
+    <a class="foot-logo" href="#top" aria-label="Zero Esclusioni, torna all’inizio">
+      <svg class="fl-mark" aria-hidden="true"><use href="#zm"/></svg>
+      <svg class="fl-name" aria-hidden="true"><use href="#zw"/></svg>
+    </a>
+    <div class="foot-top">
+      <h2 id="foot-h">Ci vediamo <span>in campo.</span></h2>
+      <a class="btn btn-y" href="#instagram">Resta aggiornato <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="foot-grid">
+      <div class="about">
+        <p>Associazione sportiva dilettantistica di beach volley e green volley. Cernusco sul Naviglio e Milano est.</p>
+      </div>
+      <nav aria-labelledby="f-nav">
+        <h3 id="f-nav">Il sito</h3>
+        <ul>
+          <li><a href="#concept">Chi siamo</a></li>
+          <li><a href="#team">La squadra</a></li>
+          <li><a href="#festival">Vibe Fest</a></li>
+          <li><a href="#tornei">I nostri tornei</a></li>
+          <li><a href="#iscrizioni">Come iscriversi</a></li>
+          <li><a href="#instagram">Instagram</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contatti</h3>
+        <ul>
+          <li><a href={links.instagram}>Instagram: «Zero Esclusioni ASD»</a></li>
+          <li>Facebook: «Zero Esclusioni ASD»</li>
+          <li><a href={links.dink}>Zero Esclusioni su Dink</a></li>
+        </ul>
+      </div>
+    </div>
+    <details class="legal">
+      <summary>Informativa privacy e dati legali</summary>
+      <p>ASD Zero Esclusioni, associazione sportiva dilettantistica senza scopo di lucro con sede a Cernusco sul Naviglio (MI), è titolare del trattamento dei dati che ci invii. Usiamo i tuoi dati solo per risponderti e organizzare le attività dell’associazione.</p>
+      <p>Iscrizioni e quote passano dall’app Dink, che ha la sua informativa. Questo sito non usa cookie di profilazione né strumenti di statistica: <a href="/cookie">leggi la cookie policy</a>. Codice fiscale e affiliazione sportiva dell’ASD sono riportati nello statuto, disponibile su richiesta.</p>
+    </details>
+  </div>
+  <div class="base">
+    <span>© 2026 ASD Zero Esclusioni</span>
+    <span class="rest" data-anchor="footer"><svg class="sball"><use href="#ball"/></svg></span>
+    <a href="/cookie">Cookie policy</a>
+    <a href="#top">Torna su</a>
+  </div>
+</footer>

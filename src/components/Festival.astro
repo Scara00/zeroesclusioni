@@ -1,0 +1,28 @@
+---
+import { festival } from '../data/site';
+---
+<section class="sec fest" id="festival" aria-labelledby="fest-h">
+  <div class="fest-in split split--rev">
+    <div>
+      <p class="fest-meta" data-reveal><span class="tag hot">In arrivo</span><span class="tag">{festival.quando}</span><span class="tag">{festival.luogo}</span></p>
+      <h2 class="fest-title" id="fest-h" data-reveal><span>Vibe</span> Fest</h2>
+      <p class="tagline" data-reveal style="--rd:80ms">Lo sport ci unisce. La musica ci accende. Il cibo ci fa incontrare.</p>
+      <p class="lead" data-reveal style="--rd:140ms">Stiamo preparando un weekend nel verde di Cernusco sul Naviglio: un torneo di green volley, il cibo dei locali del territorio e musica dal vivo. Data e luogo li annunciamo appena sono confermati.</p>
+      <div class="fest-cta" data-reveal style="--rd:200ms">
+        <a class="btn btn-p" href="#instagram">Seguici su Instagram <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn btn-y" href="#tornei">Tutti i tornei</a>
+      </div>
+    </div>
+    <div>
+      <ul class="acts">
+        <li data-reveal><span class="ic slot" data-anchor="fest"><svg class="sball" aria-hidden="true"><use href="#ball"/></svg></span><h3>Green Volley Cup</h3><p>Torneo amatoriale 4 contro 4 misto: 16 squadre sull’erba.</p></li>
+        <li data-reveal style="--rd:100ms"><span class="ic" aria-hidden="true"><svg><use href="#food-i"/></svg></span><h3>Local Food Village</h3><p>L’area food con i locali del territorio.</p></li>
+        <li data-reveal style="--rd:200ms"><span class="ic" aria-hidden="true"><svg><use href="#music-i"/></svg></span><h3>Green Vibe Stage</h3><p>DJ set e musica dal vivo.</p></li>
+      </ul>
+      <div class="prog" data-reveal style="--rd:260ms">
+        <div><b>Sabato</b><span>Gironi di qualificazione</span></div>
+        <div><b>Domenica</b><span>Finali e premiazioni</span></div>
+      </div>
+    </div>
+  </div>
+</section>
